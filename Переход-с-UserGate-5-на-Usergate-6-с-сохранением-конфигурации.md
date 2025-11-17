@@ -183,37 +183,3 @@ success
 ## :heavy_check_mark: **Готово**
 Поздравляем, вы успешно перешли на UserGate v6
 
-<style>
-.button {
-border-radius: 14px;
-color: rgb(0, 41, 123);
-display:block;
-text-align: center;
-font-family: Arial, Helvetica, sans-serif;
-font-size: 100%;
-padding: 10px 25px;
-margin-top: 1%;
-margin-left: 1%;
-text-decoration: none;
-background-color: rgb( 213, 233, 255);
-border: none;
-display:inline-block;
-}
-a.back{
-border-radius: 4px;
-color: black;
-display:block;
-width:200px;
-text-align: center;
-font-weight:bold;
-font-family: Arial, Helvetica, sans-serif;
-font-size: 15px;
-padding: 8px 10px;
-margin: left;
-margin-top: 5px;
-margin-bottom: 20px;
-text-decoration: none;
-background-color: rgb(255,237,55);
-}
-
-</style>

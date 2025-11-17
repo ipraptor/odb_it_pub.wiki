@@ -1,8 +1,5 @@
 # [[Home]] / [[Сетевая Безопасность Индекс]] / Переход с UserGate 5 на Usergate 6 с сохранением конфигурации
 ---
-
-# 🛡️ Переход с UserGate 5 на Usergate 6 с сохранением конфигурации
-
 #UserGate #Linux #NGFW 
 
 # **DISCLAIMER:**

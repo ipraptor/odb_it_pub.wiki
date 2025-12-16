@@ -1,4 +1,4 @@
-#### [[Home]] / [[Продукты ИБ]] / [[Wazuh]] / Что такое Wazuh
+#### [[Home]] / [[Продукты ИБ]] / [[Wazuh (HOME)]] / Что такое Wazuh
 ---
 #UserGate #Linux #NGFW 
 

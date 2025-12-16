@@ -1,8 +1,5 @@
 #### [[Home]] / [[Продукты ИБ]] / [[Wazuh (HOME)]] / Что такое Wazuh
 ---
-#UserGate #Linux #NGFW 
-
-
 # Wazuh — о продукте
 
 ## Назначение
